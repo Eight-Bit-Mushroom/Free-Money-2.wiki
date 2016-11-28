@@ -1,4 +1,4 @@
-![BUTTS](https://raw.githubusercontent.com/Eight-Bit-Mushroom/Free-Money-2/master/photo.jpg)
+![SHROOMS](https://raw.githubusercontent.com/Eight-Bit-Mushroom/Free-Money-2/master/photo.jpg)
 #Basic Overview
 1. App will be based on a Clicker-style app, like AdCap or CookieClicker
 2. Steampunk Theme
